@@ -1,0 +1,306 @@
+﻿/* =====================================================
+   SIMS DARK THEME
+   Works when body has data-theme="dark"
+   ===================================================== */
+
+body[data-theme="dark"] {
+    background: #121212 !important;
+    color: #ffffff !important;
+}
+
+    /* GLOBAL TEXT */
+    body[data-theme="dark"] h1,
+    body[data-theme="dark"] h2,
+    body[data-theme="dark"] h3,
+    body[data-theme="dark"] h4,
+    body[data-theme="dark"] h5,
+    body[data-theme="dark"] h6,
+    body[data-theme="dark"] p,
+    body[data-theme="dark"] label,
+    body[data-theme="dark"] span,
+    body[data-theme="dark"] div,
+    body[data-theme="dark"] .form-label,
+    body[data-theme="dark"] .fw-bold,
+    body[data-theme="dark"] .fw-semibold,
+    body[data-theme="dark"] .metric-title,
+    body[data-theme="dark"] .metric-value,
+    body[data-theme="dark"] .metric-note,
+    body[data-theme="dark"] .mini-help,
+    body[data-theme="dark"] .section-title,
+    body[data-theme="dark"] .navbar-brand,
+    body[data-theme="dark"] .text-dark,
+    body[data-theme="dark"] .card-title,
+    body[data-theme="dark"] .card-text,
+    body[data-theme="dark"] .action-title,
+    body[data-theme="dark"] .action-subtitle,
+    body[data-theme="dark"] .quick-action-title,
+    body[data-theme="dark"] .table-header,
+    body[data-theme="dark"] .form-header,
+    body[data-theme="dark"] .form-body {
+        color: #ffffff !important;
+    }
+
+    body[data-theme="dark"] .text-muted,
+    body[data-theme="dark"] .hero-card p,
+    body[data-theme="dark"] .hero-card .text-muted {
+        color: #d1d5db !important;
+    }
+
+    /* CARDS */
+    body[data-theme="dark"] .glass-card,
+    body[data-theme="dark"] .glass-panel,
+    body[data-theme="dark"] .hero-card,
+    body[data-theme="dark"] .metric-card,
+    body[data-theme="dark"] .health-card,
+    body[data-theme="dark"] .form-card,
+    body[data-theme="dark"] .table-card,
+    body[data-theme="dark"] .card,
+    body[data-theme="dark"] .card-body {
+        background: #1e1e1e !important;
+        color: #ffffff !important;
+        border-color: #333333 !important;
+        box-shadow: 0 12px 30px rgba(0,0,0,.35) !important;
+    }
+
+    /* TOPBAR */
+    body[data-theme="dark"] .topbar,
+    body[data-theme="dark"] .navbar {
+        background: #1b1b1b !important;
+        color: #ffffff !important;
+        border-color: #333333 !important;
+    }
+
+    /* SIDEBAR */
+    body[data-theme="dark"] .sidebar {
+        background: #181818 !important;
+        color: #ffffff !important;
+    }
+
+        body[data-theme="dark"] .sidebar a {
+            color: #ffffff !important;
+        }
+
+            body[data-theme="dark"] .sidebar a:hover,
+            body[data-theme="dark"] .sidebar a.active {
+                background: #2b2b2b !important;
+                color: #ffffff !important;
+            }
+
+    /* INPUTS */
+    body[data-theme="dark"] .form-control,
+    body[data-theme="dark"] .form-select,
+    body[data-theme="dark"] input,
+    body[data-theme="dark"] select,
+    body[data-theme="dark"] textarea {
+        background: #2b2b2b !important;
+        color: #ffffff !important;
+        border: 1px solid #444444 !important;
+    }
+
+        body[data-theme="dark"] .form-control:focus,
+        body[data-theme="dark"] .form-select:focus {
+            background: #333333 !important;
+            color: #ffffff !important;
+            border-color: #2563eb !important;
+            box-shadow: 0 0 0 4px rgba(37,99,235,.18) !important;
+        }
+
+    body[data-theme="dark"] ::placeholder {
+        color: #bdbdbd !important;
+    }
+
+    body[data-theme="dark"] .form-control[readonly],
+    body[data-theme="dark"] .readonly-matric {
+        background: #242424 !important;
+        color: #e5e7eb !important;
+    }
+
+/* DROPDOWN FIX */
+body:not([data-theme="dark"]) .form-select,
+body:not([data-theme="dark"]) select {
+    background-color: #ffffff !important;
+    color: #212529 !important;
+    border-color: #d1d5db !important;
+}
+
+    body:not([data-theme="dark"]) .form-select option,
+    body:not([data-theme="dark"]) select option {
+        background-color: #ffffff !important;
+        color: #212529 !important;
+    }
+
+body[data-theme="dark"] .form-select option,
+body[data-theme="dark"] select option {
+    background-color: #2b2b2b !important;
+    color: #ffffff !important;
+}
+
+/* TABLE / GRIDVIEW */
+body[data-theme="dark"] .table {
+    color: #ffffff !important;
+    border-color: #333333 !important;
+}
+
+    body[data-theme="dark"] .table thead th,
+    body[data-theme="dark"] .table th {
+        background: #252525 !important;
+        color: #ffffff !important;
+        border-color: #333333 !important;
+    }
+
+    body[data-theme="dark"] .table td {
+        background: #1e1e1e !important;
+        color: #ffffff !important;
+        border-color: #333333 !important;
+    }
+
+body[data-theme="dark"] .table-hover tbody tr:hover td {
+    background-color: #333333 !important;
+    color: #ffffff !important;
+}
+
+/* BUTTONS */
+body[data-theme="dark"] .btn-ios-light {
+    background: #2b2b2b !important;
+    color: #ffffff !important;
+    border: 1px solid #444444 !important;
+}
+
+    body[data-theme="dark"] .btn-ios-light:hover {
+        background: #3b3b3b !important;
+        color: #ffffff !important;
+    }
+
+/* LINKS */
+body[data-theme="dark"] a {
+    color: #ffffff !important;
+}
+
+    body[data-theme="dark"] a:hover {
+        color: #93c5fd !important;
+    }
+
+/* PILLS / ICONS */
+body[data-theme="dark"] .pill {
+    background: rgba(37,99,235,.22) !important;
+    color: #bfdbfe !important;
+}
+
+body[data-theme="dark"] .metric-icon,
+body[data-theme="dark"] .dashboard-icon {
+    background: rgba(37,99,235,.20) !important;
+    color: #60a5fa !important;
+}
+
+/* ACTION TILE */
+body[data-theme="dark"] .action-tile {
+    background: #242424 !important;
+    color: #ffffff !important;
+    border-color: #333333 !important;
+}
+
+    body[data-theme="dark"] .action-tile:hover {
+        background: #2b2b2b !important;
+        color: #93c5fd !important;
+    }
+
+/* STATUS COLORS */
+body[data-theme="dark"] .text-danger {
+    color: #fca5a5 !important;
+}
+
+body[data-theme="dark"] .text-success {
+    color: #86efac !important;
+}
+
+body[data-theme="dark"] .text-warning {
+    color: #fde68a !important;
+}
+
+body[data-theme="dark"] .text-primary {
+    color: #60a5fa !important;
+}
+
+/* =====================================================
+   OFFICIAL TRANSCRIPT / REPORT PAPER FIX
+   White paper stays readable in dark mode
+   ===================================================== */
+
+body[data-theme="dark"] .transcript {
+    background: #ffffff !important;
+    color: #111827 !important;
+    border: 1px solid #d1d5db !important;
+}
+
+    body[data-theme="dark"] .transcript h1,
+    body[data-theme="dark"] .transcript h2,
+    body[data-theme="dark"] .transcript h3,
+    body[data-theme="dark"] .transcript h4,
+    body[data-theme="dark"] .transcript h5,
+    body[data-theme="dark"] .transcript h6,
+    body[data-theme="dark"] .transcript p,
+    body[data-theme="dark"] .transcript span,
+    body[data-theme="dark"] .transcript div,
+    body[data-theme="dark"] .transcript td,
+    body[data-theme="dark"] .transcript th,
+    body[data-theme="dark"] .transcript strong,
+    body[data-theme="dark"] .transcript label {
+        color: #111827 !important;
+    }
+
+body[data-theme="dark"] .transcript-title {
+    border-bottom: 2px solid #111827 !important;
+}
+
+body[data-theme="dark"] .semester-title {
+    background: #e5e7eb !important;
+    color: #111827 !important;
+    border-color: #d1d5db !important;
+}
+
+body[data-theme="dark"] .transcript .table,
+body[data-theme="dark"] .transcript .table td,
+body[data-theme="dark"] .transcript .table th {
+    background: #ffffff !important;
+    color: #111827 !important;
+    border-color: #d1d5db !important;
+}
+
+/* PRINT MODE */
+@media print {
+    body,
+    body[data-theme="dark"] {
+        background: #ffffff !important;
+        color: #111827 !important;
+    }
+
+        body[data-theme="dark"] .transcript,
+        body[data-theme="dark"] .transcript * {
+            color: #111827 !important;
+            background: #ffffff !important;
+        }
+
+
+}
+
+/* ==========================================
+   DASHBOARD STATISTICS FIX
+========================================== */
+
+body[data-theme="dark"] .health-card .health-value,
+body[data-theme="dark"] .health-card .health-value *,
+body[data-theme="dark"] .metric-card .metric-value,
+body[data-theme="dark"] .metric-card .metric-value *,
+body[data-theme="dark"] .stat-card .stat-number,
+body[data-theme="dark"] .stat-card .stat-number *,
+body[data-theme="dark"] .glass-card .health-value,
+body[data-theme="dark"] .glass-card .metric-value,
+body[data-theme="dark"] .glass-card .stat-number {
+    color: #ffffff !important;
+}
+
+/* Labels */
+body[data-theme="dark"] .health-label,
+body[data-theme="dark"] .metric-title {
+    color: #d1d5db !important;
+}
